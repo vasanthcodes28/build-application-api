@@ -1,0 +1,25 @@
+application_id,role,status,submitted_date,reviewer_role
+APP-1001,Full Stack Developer Intern,interview_scheduled,2026-11-01,Engineering Manager
+APP-1002,Frontend Engineer Intern,offer_extended,2026-11-02,Tech Lead
+APP-1003,Backend Engineer Intern,under_review,2026-11-03,Senior Full Stack Engineer
+APP-1004,QA Automation Intern,rejected,2026-11-04,HR Coordinator
+APP-1005,DevOps Intern,submitted,2026-11-05,Engineering Manager
+APP-1006,Full Stack Developer Intern,interview_scheduled,2026-11-06,Tech Lead
+APP-1007,Frontend Engineer Intern,offer_extended,2026-11-07,Senior Full Stack Engineer
+APP-1008,Backend Engineer Intern,under_review,2026-11-08,HR Coordinator
+APP-1009,QA Automation Intern,rejected,2026-11-09,
+APP-1010,DevOps Intern,submitted,2026-11-10,Tech Lead
+APP-1011,Full Stack Developer Intern,interview_scheduled,2026-11-11,Senior Full Stack Engineer
+APP-1012,Frontend Engineer Intern,offer_extended,2026-11-12,HR Coordinator
+APP-1013,Backend Engineer Intern,under_review,2026-11-13,Engineering Manager
+APP-1014,QA Automation Intern,rejected,2026-11-14,Tech Lead
+APP-1015,DevOps Intern,submitted,2026-12-15,Senior Full Stack Engineer
+APP-1016,Full Stack Developer Intern,interview_scheduled,2026-12-16,HR Coordinator
+APP-1017,Frontend Engineer Intern,offer_extended,2026-12-17,Engineering Manager
+APP-1018,Backend Engineer Intern,,2026-12-18,Tech Lead
+APP-1019,QA Automation Intern,rejected,2026-12-19,Senior Full Stack Engineer
+APP-1020,DevOps Intern,submitted,2026-12-20,HR Coordinator
+APP-1021,Full Stack Developer Intern,interview_scheduled,2026-12-21,Engineering Manager
+APP-1022,Frontend Engineer Intern,offer_extended,2026-12-22,Tech Lead
+APP-1023,Backend Engineer Intern,under_review,2026-12-23,Senior Full Stack Engineer
+APP-1024,QA Automation Intern,rejected,2026-12-24,HR Coordinator
